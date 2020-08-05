@@ -1,1 +1,1 @@
-Welcome to the coga wiki!
+Note our main coga wiki is at https://www.w3.org/WAI/GL/task-forces/coga/wiki/Main_Page
